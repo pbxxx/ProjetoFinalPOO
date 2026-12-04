@@ -1,0 +1,5 @@
+target/
+relatorio.html
+*.class
+.idea/
+/src/main/resources/db.properties
